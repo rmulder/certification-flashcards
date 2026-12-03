@@ -19,10 +19,10 @@ export const reliabilityContinuityCards: Card[] = [
     tags: ['ebs', 'snapshots', 'restore'],
     question: 'An operations runbook needs EC2 volume snapshot and restore procedures. Which documentation should be prioritized?',
     options: [
-      'Amazon EBS snapshots and AMI lifecycle docs',
-      'Amazon Lex V2 docs',
-      'AWS Wavelength docs',
-      'AWS Transfer Family docs only',
+      'Use Amazon EBS snapshots and AMI lifecycle docs',
+      'Use Amazon Lex V2 docs',
+      'Use AWS Wavelength docs',
+      'Use AWS Transfer Family docs only',
     ],
     correctAnswers: [0],
     explanation:
@@ -35,10 +35,10 @@ export const reliabilityContinuityCards: Card[] = [
     tags: ['rds', 'multi-az', 'read-replicas'],
     question: 'A database team must choose between high availability and read-scaling patterns in RDS. Which reference is MOST appropriate?',
     options: [
-      'Amazon RDS User Guide',
-      'AWS Budgets User Guide',
-      'Amazon Kendra docs',
-      'AWS SimSpace Weaver docs',
+      'Use Amazon RDS User Guide',
+      'Use AWS Budgets User Guide',
+      'Use Amazon Kendra docs',
+      'Use AWS SimSpace Weaver docs',
     ],
     correctAnswers: [0],
     explanation:
@@ -62,10 +62,10 @@ export const reliabilityContinuityCards: Card[] = [
     tags: ['autoscaling', 'ec2', 'availability'],
     question: 'An app must stay available during demand shifts using lifecycle hooks and health-based scaling. Which docs are MOST relevant?',
     options: [
-      'Amazon EC2 Auto Scaling User Guide',
-      'Amazon Forecast docs',
-      'AWS Proton docs',
-      'Amazon Macie docs only',
+      'Use Amazon EC2 Auto Scaling User Guide',
+      'Use Amazon Forecast docs',
+      'Use AWS Proton docs',
+      'Use Amazon Macie docs only',
     ],
     correctAnswers: [0],
     explanation:
@@ -79,9 +79,9 @@ export const reliabilityContinuityCards: Card[] = [
     question: 'A team is designing resilient traffic distribution with target health checks. Which service guidance is MOST appropriate?',
     options: [
       'Elastic Load Balancing documentation',
-      'AWS Ground Station docs',
-      'AWS Wickr docs',
-      'AWS CodeArtifact docs only',
+      'Use AWS Ground Station docs',
+      'Use AWS Wickr docs',
+      'Use AWS CodeArtifact docs only',
     ],
     correctAnswers: [0],
     explanation:
@@ -105,10 +105,10 @@ export const reliabilityContinuityCards: Card[] = [
     tags: ['efs', 'fsx', 'storage-resilience'],
     question: 'A mixed Linux/Windows fleet needs highly available shared file storage. Which documentation set is MOST relevant?',
     options: [
-      'Amazon EFS and Amazon FSx documentation',
-      'Amazon Braket docs',
-      'AWS IoT TwinMaker docs',
-      'AWS DataZone docs only',
+      'Use Amazon EFS and Amazon FSx documentation',
+      'Use Amazon Braket docs',
+      'Use AWS IoT TwinMaker docs',
+      'Use AWS DataZone docs only',
     ],
     correctAnswers: [0],
     explanation:
@@ -128,7 +128,7 @@ export const reliabilityContinuityCards: Card[] = [
     ],
     correctAnswers: [0],
     explanation:
-      'Use AWS DR guidance for pilot light, warm standby, and multi-site patterns: https://docs.aws.amazon.com/whitepapers/latest/disaster-recovery-workloads-on-aws/disaster-recovery-workloads-on-aws.html',
+      'AWS DR guidance for pilot light, warm standby, and multi-site patterns: https://docs.aws.amazon.com/whitepapers/latest/disaster-recovery-workloads-on-aws/disaster-recovery-workloads-on-aws.html',
   },
   {
     id: 'soa-reliability-010',
@@ -137,10 +137,10 @@ export const reliabilityContinuityCards: Card[] = [
     tags: ['resilience-hub', 'workload-assessment', 'drills'],
     question: 'A team wants continuous resilience scoring and improvement recommendations for workloads. Which service should they use?',
     options: [
-      'AWS Resilience Hub documentation',
-      'AWS Payment Cryptography docs',
-      'Amazon CodeWhisperer docs only',
-      'Amazon Chime SDK docs only',
+      'Use AWS Resilience Hub documentation',
+      'Use AWS Payment Cryptography docs',
+      'Use Amazon CodeWhisperer docs only',
+      'Use Amazon Chime SDK docs only',
     ],
     correctAnswers: [0],
     explanation:
@@ -153,10 +153,10 @@ export const reliabilityContinuityCards: Card[] = [
     tags: ['fault-injection', 'chaos-engineering', 'testing'],
     question: 'An SRE team wants to validate failure assumptions with controlled disruption experiments. Which AWS service is MOST appropriate?',
     options: [
-      'AWS Fault Injection Service (FIS) docs',
-      'AWS Resource Explorer docs',
-      'Amazon Rekognition docs',
-      'Amazon Monitron docs',
+      'Use AWS Fault Injection Service (FIS) docs',
+      'Use AWS Resource Explorer docs',
+      'Use Amazon Rekognition docs',
+      'Use Amazon Monitron docs',
     ],
     correctAnswers: [0],
     explanation:
@@ -169,7 +169,7 @@ export const reliabilityContinuityCards: Card[] = [
     tags: ['well-architected-labs', 'hands-on', 'reliability-pillar'],
     question: 'A candidate wants guided practical exercises focused on reliability best practices. Which resource is BEST?',
     options: [
-      'AWS Well-Architected Labs',
+      'Use AWS Well-Architected Labs',
       'Only product launch livestreams',
       'Only marketing keynote recaps',
       'Only pricing pages',
@@ -373,7 +373,7 @@ function buildModule7HighAvailabilityCards(): Card[] {
       options: [
         'Listener rules (conditions and priority), with a default rule fallback',
         'The EC2 AMI ID of each target',
-        'CloudTrail event history',
+        'Use CloudTrail event history',
         'The Route 53 hosted zone name only',
       ],
       correctAnswers: [0],
@@ -1016,7 +1016,7 @@ function buildModule13ObjectStorageCards(): Card[] {
       options: [
         'Configure S3 Event Notifications for required object event types and target services',
         'Run weekly S3 Inventory exports and process deltas manually',
-        'Use only S3 lifecycle transitions as event triggers',
+        'Use S3 lifecycle transitions as the only event trigger mechanism',
         'Poll bucket metrics once per day from CloudWatch',
       ],
       correctAnswers: [0],

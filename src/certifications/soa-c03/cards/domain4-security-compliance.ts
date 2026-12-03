@@ -19,10 +19,10 @@ export const securityComplianceCards: Card[] = [
     tags: ['sts', 'cross-account', 'temporary-credentials'],
     question: 'Multiple AWS accounts need secure temporary access patterns using assumed roles. Which documentation is MOST relevant?',
     options: [
-      'AWS Security Token Service (STS) docs',
-      'AWS Lambda Layers docs only',
-      'AWS Data Pipeline legacy docs only',
-      'Amazon Pinpoint docs only',
+      'Use AWS Security Token Service (STS) docs',
+      'Use AWS Lambda Layers docs only',
+      'Use AWS Data Pipeline legacy docs only',
+      'Use Amazon Pinpoint docs only',
     ],
     correctAnswers: [0],
     explanation:
@@ -46,10 +46,10 @@ export const securityComplianceCards: Card[] = [
     tags: ['secrets-manager', 'parameter-store', 'credentials'],
     question: 'An application must rotate credentials automatically and avoid hardcoded secrets. Which service guidance should be used first?',
     options: [
-      'AWS Secrets Manager User Guide',
-      'AWS CodeCommit docs only',
-      'Amazon Detective docs only',
-      'AWS Clean Rooms docs only',
+      'Use AWS Secrets Manager User Guide',
+      'Use AWS CodeCommit docs only',
+      'Use Amazon Detective docs only',
+      'Use AWS Clean Rooms docs only',
     ],
     correctAnswers: [0],
     explanation:
@@ -106,10 +106,10 @@ export const securityComplianceCards: Card[] = [
     tags: ['waf', 'shield', 'ddos'],
     question: 'A public web workload needs layer-7 filtering plus DDoS protection planning. Which documentation set is MOST relevant?',
     options: [
-      'AWS WAF and AWS Shield documentation',
-      'AWS Data Exchange docs only',
-      'Amazon WorkMail docs only',
-      'AWS Mainframe Modernization docs only',
+      'Use AWS WAF and AWS Shield documentation',
+      'Use AWS Data Exchange docs only',
+      'Use Amazon WorkMail docs only',
+      'Use AWS Mainframe Modernization docs only',
     ],
     correctAnswers: [0],
     explanation:
@@ -144,14 +144,14 @@ export const securityComplianceCards: Card[] = [
     tags: ['ramp-up-guide', 'training-plan', 'exam-readiness'],
     question: 'A candidate wants an official, structured path to prepare for SOA-C03 and related labs. Which page should they use?',
     options: [
-      'AWS Certification exam prep and ramp-up guides',
-      'AWS Skill Builder role-based learning plan',
+      'Use AWS Certification exam prep and ramp-up guides',
+      'Use AWS Skill Builder role-based learning plan',
       'Only personal notes',
       'Only release notes',
     ],
     correctAnswers: [0],
     explanation:
-      'Use AWS certification prep pages and ramp-up guidance to organize study: https://aws.amazon.com/certification/',
+      'AWS certification prep pages and ramp-up guidance help organize study: https://aws.amazon.com/certification/',
   },
   ...buildModule10DataSecurityAuditingCards(),
   ...buildModule11SecureResilientNetworksCards(),
@@ -221,10 +221,10 @@ function buildModule10DataSecurityAuditingCards(): Card[] {
       question:
         'A security architect is validating GuardDuty input coverage. Which data-source combination aligns with core GuardDuty detections?',
       options: [
-        'CloudTrail events, VPC Flow Logs, and DNS logs',
+        'Use CloudTrail events, VPC Flow Logs, and DNS logs',
         'CloudFront access logs, AWS Budgets, and Cost Explorer',
-        'RDS Performance Insights, S3 Inventory, and Trusted Advisor checks',
-        'CloudFormation drift reports, Route 53 health checks, and AMI catalogs',
+        'Use RDS Performance Insights, S3 Inventory, and Trusted Advisor checks',
+        'Use CloudFormation drift reports, Route 53 health checks, and AMI catalogs',
       ],
       correctAnswers: [0],
       explanation:

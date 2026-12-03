@@ -8,10 +8,10 @@ export const monitoringRemediationCards: Card[] = [
     tags: ['soa-c03', 'exam-guide', 'aws-training'],
     question: 'A new SysOps candidate needs to align study to tested objectives before doing practice exams. What should they review first?',
     options: [
-      'AWS Whitepapers library',
+      'Use AWS Whitepapers library',
       'Official AWS SOA-C03 exam guide',
       'Random practice exam bank',
-      'AWS service FAQs and release notes',
+      'Use AWS service FAQs and release notes',
     ],
     correctAnswers: [1],
     explanation:
@@ -35,10 +35,10 @@ export const monitoringRemediationCards: Card[] = [
     tags: ['cloudwatch', 'docs', 'alarms'],
     question: 'An operations team must design monitoring with metrics, alarms, logs, and dashboards. Which reference should they consult first?',
     options: [
-      'Amazon S3 User Guide',
-      'Amazon CloudWatch documentation',
-      'AWS Budgets documentation only',
-      'AWS Marketplace guides',
+      'Use Amazon S3 User Guide',
+      'Use Amazon CloudWatch documentation',
+      'Use AWS Budgets documentation only',
+      'Use AWS Marketplace guides',
     ],
     correctAnswers: [1],
     explanation:
@@ -51,10 +51,10 @@ export const monitoringRemediationCards: Card[] = [
     tags: ['cloudtrail', 'audit', 'logs'],
     question: 'During an investigation, the team needs authoritative guidance on AWS API activity history and auditing. Which source is MOST appropriate?',
     options: [
-      'AWS CloudTrail User Guide',
-      'Amazon Route 53 Developer Guide',
-      'AWS Lambda Powertools docs',
-      'AWS Snowball docs',
+      'Use AWS CloudTrail User Guide',
+      'Use Amazon Route 53 Developer Guide',
+      'Use AWS Lambda Powertools docs',
+      'Use AWS Snowball docs',
     ],
     correctAnswers: [0],
     explanation:
@@ -67,10 +67,10 @@ export const monitoringRemediationCards: Card[] = [
     tags: ['eventbridge', 'event-driven-ops', 'remediation'],
     question: 'A team wants event-driven remediation workflows triggered by operational events. Which service guidance should anchor the design?',
     options: [
-      'Amazon EventBridge User Guide',
-      'AWS Systems Manager Automation docs',
-      'AWS Glue DataBrew docs',
-      'AWS App Runner docs',
+      'Use Amazon EventBridge User Guide',
+      'Use AWS Systems Manager Automation docs',
+      'Use AWS Glue DataBrew docs',
+      'Use AWS App Runner docs',
     ],
     correctAnswers: [0],
     explanation:
@@ -83,10 +83,10 @@ export const monitoringRemediationCards: Card[] = [
     tags: ['x-ray', 'observability', 'troubleshooting'],
     question: 'Latency spans multiple microservices and the team needs request-level traces. Which AWS service is MOST relevant?',
     options: [
-      'AWS X-Ray Developer Guide',
-      'AWS Data Exchange docs',
-      'AWS Wickr docs',
-      'AWS Ground Station docs',
+      'Use AWS X-Ray Developer Guide',
+      'Use AWS Data Exchange docs',
+      'Use AWS Wickr docs',
+      'Use AWS Ground Station docs',
     ],
     correctAnswers: [0],
     explanation:
@@ -111,9 +111,9 @@ export const monitoringRemediationCards: Card[] = [
     question: 'An incident may be caused by AWS service events affecting your account resources. Where should operators check first?',
     options: [
       'Personal Health Dashboard documentation',
-      'AWS Pricing Calculator docs',
-      'AWS IQ FAQ',
-      'AWS Service Health dashboard docs',
+      'Use AWS Pricing Calculator docs',
+      'Use AWS IQ FAQ',
+      'Use AWS Service Health dashboard docs',
     ],
     correctAnswers: [0],
     explanation:
@@ -126,10 +126,10 @@ export const monitoringRemediationCards: Card[] = [
     tags: ['systems-manager', 'opscenter', 'incident-manager'],
     question: 'A team is formalizing incident response with OpsCenter and Incident Manager capabilities. Which documentation family is MOST appropriate?',
     options: [
-      'AWS Systems Manager documentation',
-      'Amazon Chime docs',
-      'AWS AppSync docs',
-      'AWS Mainframe Modernization docs',
+      'Use AWS Systems Manager documentation',
+      'Use Amazon Chime docs',
+      'Use AWS AppSync docs',
+      'Use AWS Mainframe Modernization docs',
     ],
     correctAnswers: [0],
     explanation:
@@ -142,14 +142,14 @@ export const monitoringRemediationCards: Card[] = [
     tags: ['well-architected', 'operational-excellence', 'review'],
     question: 'A team wants to evaluate operational decisions against AWS best practices. Which framework should guide that analysis?',
     options: [
-      'AWS Well-Architected Framework',
+      'Use AWS Well-Architected Framework',
       'Only the AWS re:Post homepage',
-      'AWS Architecture Center reference patterns',
+      'Use AWS Architecture Center reference patterns',
       'Only EC2 instance type tables',
     ],
     correctAnswers: [0],
     explanation:
-      'Use Operational Excellence guidance from Well-Architected: https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html',
+      'Operational Excellence guidance from Well-Architected: https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html',
   },
   {
     id: 'soa-monitoring-011',
@@ -158,9 +158,9 @@ export const monitoringRemediationCards: Card[] = [
     tags: ['workshop', 'cloudwatch', 'hands-on'],
     question: 'An engineer needs hands-on practice quickly for CloudWatch alarms, dashboards, and logs. Which resource type is BEST?',
     options: [
-      'AWS Workshops labs',
+      'Use AWS Workshops labs',
       'Only certification badge images',
-      'AWS re:Post knowledge center articles',
+      'Use AWS re:Post knowledge center articles',
       'Only release notes',
     ],
     correctAnswers: [0],
@@ -174,10 +174,10 @@ export const monitoringRemediationCards: Card[] = [
     tags: ['faq', 'exam-policies', 'prep-plan'],
     question: 'Before scheduling SOA-C03, a candidate wants to confirm retake rules, logistics, and scoring policy. Which page should they read?',
     options: [
-      'AWS Certification FAQ',
-      'AWS Training and Certification overview',
-      'AWS Store checkout page',
-      'AWS exam prep official page',
+      'Use AWS Certification FAQ',
+      'Use AWS Training and Certification overview',
+      'Use AWS Store checkout page',
+      'Use AWS exam prep official page',
     ],
     correctAnswers: [0],
     explanation:
@@ -223,10 +223,10 @@ function buildModule9SystemHealthCards(): Card[] {
       question:
         'A team needs a shared operations view across several AWS Regions. What is the best CloudWatch feature to start with?',
       options: [
-        'CloudWatch Dashboards with cross-Region widgets',
-        'CloudTrail event history only',
-        'IAM Access Analyzer',
-        'AWS Cost Categories',
+        'Use CloudWatch Dashboards with cross-Region widgets',
+        'Use CloudTrail event history only',
+        'Use IAM Access Analyzer',
+        'Use AWS Cost Categories',
       ],
       correctAnswers: [0],
       explanation:
@@ -276,8 +276,8 @@ function buildModule9SystemHealthCards(): Card[] {
       question:
         'A centralized operations team monitors several accounts. Which approach best supports a single pane of glass?',
       options: [
-        'CloudWatch dashboards using cross-account observability views',
-        'CloudWatch cross-account observability setup',
+        'Use CloudWatch dashboards using cross-account observability views',
+        'Use CloudWatch cross-account observability setup',
         'Manual spreadsheet updates',
         'One-time exports to CSV',
       ],
@@ -293,10 +293,10 @@ function buildModule9SystemHealthCards(): Card[] {
       question:
         'An EC2 instance alarm fired, but the app team suspects AWS infrastructure impact. Which view should be checked first?',
       options: [
-        'CloudWatch Resource Health view',
-        'S3 inventory report',
-        'AWS Marketplace product page',
-        'KMS key rotation schedule',
+        'Use CloudWatch Resource Health view',
+        'Use S3 inventory report',
+        'Use AWS Marketplace product page',
+        'Use KMS key rotation schedule',
       ],
       correctAnswers: [0],
       explanation:
@@ -448,9 +448,9 @@ function buildModule14CostOptimizationCards(): Card[] {
       question:
         'A team wants notifications when resource utilization drops below target efficiency levels, not just when cost rises. Which tool supports this?',
       options: [
-        'AWS Budgets with utilization-related thresholds and alerts',
+        'Use AWS Budgets with utilization-related thresholds and alerts',
         'Route 53 traffic policies',
-        'AWS Certificate Manager',
+        'Use AWS Certificate Manager',
         'EBS snapshot copy operations',
       ],
       correctAnswers: [0],
@@ -466,9 +466,9 @@ function buildModule14CostOptimizationCards(): Card[] {
         'A cost owner wants purchase guidance based on observed usage to lower compute costs. Which Cost Explorer feature is MOST relevant?',
       options: [
         'Reserved Instance recommendations',
-        'CloudWatch metric streams',
-        'GuardDuty threat findings',
-        'AWS Config conformance packs',
+        'Use CloudWatch metric streams',
+        'Use GuardDuty threat findings',
+        'Use AWS Config conformance packs',
       ],
       correctAnswers: [0],
       explanation:
