@@ -8,10 +8,10 @@ export const deploymentAutomationCards: Card[] = [
     tags: ['cloudformation', 'iac', 'stacks'],
     question: 'A team is standardizing infrastructure changes with stack-based IaC workflows. Which primary reference should they use?',
     options: [
-      'AWS CloudFormation User Guide',
-      'Amazon Textract docs only',
-      'Amazon Neptune docs only',
-      'AWS Marketplace seller docs',
+      'Use AWS CloudFormation User Guide',
+      'Use Amazon Textract docs only',
+      'Use Amazon Neptune docs only',
+      'Use AWS Marketplace seller docs',
     ],
     correctAnswers: [0],
     explanation:
@@ -90,10 +90,10 @@ export const deploymentAutomationCards: Card[] = [
     tags: ['control-tower', 'organizations', 'multi-account'],
     question: 'An organization is establishing a multi-account landing zone with centralized governance controls. Which documentation is MOST appropriate?',
     options: [
-      'AWS Control Tower documentation',
-      'AWS Elastic Beanstalk docs only',
-      'Amazon Lightsail docs only',
-      'AWS Device Farm docs only',
+      'Use AWS Control Tower documentation',
+      'Use AWS Elastic Beanstalk docs only',
+      'Use Amazon Lightsail docs only',
+      'Use AWS Device Farm docs only',
     ],
     correctAnswers: [0],
     explanation:
@@ -143,7 +143,7 @@ export const deploymentAutomationCards: Card[] = [
     task: '3.6',
     tags: ['repost', 'knowledge-base', 'troubleshooting'],
     question: 'An engineer needs AWS-focused troubleshooting discussions and practical fixes from the community. Which official forum is best?',
-    options: ['AWS re:Post', 'AWS re:Post accepted answers', 'Generic Q&A with no AWS context', 'AWS Knowledge Center troubleshooting articles'],
+    options: ['AWS re:Post', 'AWS Support case console', 'Generic Q&A with no AWS context', 'AWS Knowledge Center troubleshooting articles'],
     correctAnswers: [0],
     explanation:
       'AWS re:Post contains vetted AWS troubleshooting discussions: https://repost.aws/',
@@ -516,8 +516,8 @@ function buildModule6ManageResourcesCards(): Card[] {
       question:
         'An EC2 instance is missing from Session Manager. What should be the FIRST troubleshooting check?',
       options: [
-        'SSM Agent status, network path to SSM endpoints, and IAM role permissions',
-        'ALB listener SSL policy and ACM certificate chain',
+        'Verify SSM Agent status, network path to SSM endpoints, and IAM role permissions',
+        'Review ALB listener SSL policy and ACM certificate chain',
         'Route 53 health-check failure thresholds',
         'EBS snapshot lifecycle and retention rules',
       ],
